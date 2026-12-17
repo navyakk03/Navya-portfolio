@@ -685,80 +685,110 @@ h1,h2,h3,h4 {
 
 /* EXPERIENCE */
 
-.experience-section { background: #EAF1FF; }
+/* EXPERIENCE */
 
-.timeline {
-  max-width: 850px;
-  margin: 45px auto 0;
-  position: relative;
+.experience-section {
+  background: #EAF1FF;
 }
 
-.timeline:before {
-  content: "";
-  position: absolute;
-  left: 9px;
-  top: 8px;
-  bottom: 10px;
-  width: 2px;
-  background: #B8D8FF;
+.timeline {
+  position: relative;
+  max-width: 1050px;
+  margin: 45px auto 0;
+  padding-left: 42px;
+  border-left: 2px solid #B8D8FF;
 }
 
 .timeline-item {
   position: relative;
-  padding: 0 0 38px 45px;
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr);
+  gap: 28px;
+  padding-bottom: 38px;
 }
 
-.timeline-item:last-child { padding-bottom: 0; }
-
-.timeline-dot {
+.timeline-marker {
   position: absolute;
-  left: 0;
-  top: 5px;
-  width: 20px;
-  height: 20px;
-  border: 4px solid #EAF1FF;
+  left: -51px;
+  top: 7px;
+  width: 22px;
+  height: 22px;
   border-radius: 50%;
-  background: var(--blue);
-  box-shadow: 0 0 0 2px var(--blue);
-}
-
-.timeline-card {
-  background: white;
-  border: 1px solid #DFE8F6;
-  border-radius: 14px;
-  padding: 25px 28px;
-}
-
-.timeline-card h3 {
-  color: var(--navy);
-  margin: 0 0 7px;
-  font-size: 19px;
-}
-
-.timeline-company {
-  color: var(--blue);
-  font-size: 13px;
-  font-weight: 700;
+  background: #168BFF;
+  border: 5px solid #EAF1FF;
+  box-shadow: 0 0 0 2px #168BFF;
 }
 
 .timeline-date {
   display: inline-block;
-  margin: 12px 0;
-  color: #75869F;
+  align-self: start;
+  background: #F0F5FF;
+  color: #63738D;
+  padding: 10px 13px;
+  border-radius: 8px;
   font-size: 11px;
-  background: #EFF5FF;
-  padding: 6px 10px;
-  border-radius: 5px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  line-height: 1.6;
 }
 
-.timeline-card p,
-.timeline-card li {
-  color: var(--muted);
-  font-size: 13px;
-  line-height: 1.85;
+.timeline-body {
+  min-width: 0;
+  background: #FFFFFF;
+  border: 1px solid #DFE8F6;
+  border-radius: 16px;
+  padding: 28px 32px;
+  box-shadow: 0 6px 22px rgba(7, 27, 58, 0.05);
 }
 
-.timeline-card ul { padding-left: 19px; }
+.timeline-body h3 {
+  color: #071B3A;
+  margin: 0 0 8px;
+  font-size: 21px;
+}
+
+.timeline-body h4 {
+  color: #168BFF;
+  margin: 0 0 15px;
+  font-size: 15px;
+}
+
+.timeline-body h4 span {
+  color: #63738D;
+  font-weight: 400;
+}
+
+.timeline-body ul {
+  padding-left: 19px;
+  margin-bottom: 0;
+  color: #63738D;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+@media (max-width: 700px) {
+  .timeline {
+    margin-left: 8px;
+    padding-left: 28px;
+  }
+
+  .timeline-item {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .timeline-marker {
+    left: -39px;
+  }
+
+  .timeline-date {
+    justify-self: start;
+  }
+
+  .timeline-body {
+    padding: 22px;
+  }
+}
 
 /* EDUCATION */
 
